@@ -54,7 +54,7 @@ pip install -r requirements.txt
 
 ### 训练模型
 
-使用 Web UI 或 Notebook 前需要先训练模型（推荐 GPU，每个约 5-15 分钟）。
+使用 Web UI 或 Notebook 前需要先训练模型。
 
 首次运行时会自动下载 CIFAR-10 数据集（~163MB，保存至 `data/` 目录）：
 
